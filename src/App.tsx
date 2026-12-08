@@ -120,14 +120,22 @@ export default function App() {
       />
 
       <main className="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
-        <section className="mb-6 rounded-3xl border border-ink-200/70 bg-white p-6 shadow-card sm:p-8">
-          <h1 className="max-w-2xl text-[26px] font-extrabold leading-[1.25] text-ink-900 sm:text-[32px]">
-            Sąsiedzka pomoc dla seniorów — od ręki, z sercem.
-          </h1>
-          <p className="mt-3 max-w-2xl text-[17px] text-ink-600 sm:text-[18px]">
-            Zweryfikowani młodzi pomocnicy ze studenckimi legitymacjami pomagają seniorom z
-            codziennymi zadaniami: wyprowadzą psa, zrobią zakupy czy towarzyszą na spacerze.
-          </p>
+        <section className="mb-6 overflow-hidden rounded-3xl border border-ink-200/70 bg-white shadow-card">
+          <img
+            src="https://images.pexels.com/photos/39191044/pexels-photo-39191044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+            alt="Uśmiechnięci seniorzy spędzający razem czas"
+            className="h-56 w-full object-cover sm:h-72 lg:h-80"
+            loading="eager"
+          />
+          <div className="p-6 sm:p-8">
+            <h1 className="max-w-2xl text-[26px] font-extrabold leading-[1.25] text-ink-900 sm:text-[32px]">
+              Sąsiedzka pomoc dla seniorów — od ręki, z sercem.
+            </h1>
+            <p className="mt-3 max-w-2xl text-[17px] text-ink-600 sm:text-[18px]">
+              Zweryfikowani młodzi pomocnicy ze studenckimi legitymacjami pomagają seniorom z
+              codziennymi zadaniami: wyprowadzą psa, zrobią zakupy czy towarzyszą na spacerze.
+            </p>
+          </div>
         </section>
 
         <FiltrBar
